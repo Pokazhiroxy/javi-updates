@@ -1,7 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "2.6",
-  "downloadUrl": "https://github.com/Pokazhiroxy/javi-updates/releases/download/v2.6-b8/Javi-descargas-2.6.apk",
-  "notes": "Nueva versión lista con mejoras y correcciones.",
+  "versionCode": 9,
+  "versionName": "2.7",
+  "downloadUrl": "https://github.com/Pokazhiroxy/javi-updates/releases/download/v2.7-b9/Javi-descargas-2.7.apk",
+  "sha256": "4ca1b48567bd6df7100c259d5f6417ed73ae0b9f2dbc1f1aaeebeb6125226708",
+  "notes": "Nueva versión lista con descarga e instalación directa dentro de la app.",
   "mandatory": false
 }
